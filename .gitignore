@@ -13,3 +13,6 @@ frontend/build/
 
 # OS
 .DS_Store
+
+#document
+project-reference-notes.docx
