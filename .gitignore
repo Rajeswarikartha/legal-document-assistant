@@ -1,0 +1,15 @@
+# Python
+backend/ai_env/
+__pycache__/
+*.pyc
+
+# Project data (not meant to be committed)
+backend/documents/
+backend/vectorstore/
+
+# Node / React
+frontend/node_modules/
+frontend/build/
+
+# OS
+.DS_Store
